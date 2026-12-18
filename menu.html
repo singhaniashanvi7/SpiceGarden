@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Garden | Menu & Enquiry</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Spice<span>Garden</span></a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About & Hours</a>
+    <a class="active" href="menu.html">Menu & Enquiry</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-banner"><p class="eyebrow">MADE TO BE ENJOYED</p><h1>Our menu</h1><p>Explore something delicious for every appetite.</p></section>
+  <section class="section">
+    <div class="section-heading"><p class="eyebrow">FOOD & FLAVOUR</p><h2>Menu favourites</h2><p><span class="veg-key">● Vegetarian</span> &nbsp; <span class="nonveg-key">● Non-vegetarian</span></p></div>
+    <div class="menu-layout">
+      <div class="menu-group"><h3>Starters</h3>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Veg Spring Rolls</h4><p>Crispy rolls filled with seasoned vegetables.</p></div><strong>₹149</strong></div>
+        <div class="menu-item"><div><h4><span class="nonveg">●</span> Chicken Tikka</h4><p>Smoky, yoghurt-marinated chicken pieces.</p></div><strong>₹229</strong></div>
+      </div>
+      <div class="menu-group"><h3>Main course</h3>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Paneer Butter Masala</h4><p>Paneer in a creamy tomato-cashew gravy.</p></div><strong>₹249</strong></div>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Dal Tadka</h4><p>Yellow lentils finished with a spiced tempering.</p></div><strong>₹189</strong></div>
+        <div class="menu-item"><div><h4><span class="nonveg">●</span> Chicken Curry</h4><p>Traditional chicken curry with aromatic spices.</p></div><strong>₹279</strong></div>
+      </div>
+      <div class="menu-group"><h3>Rice & breads</h3>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Veg Pulao</h4><p>Basmati rice cooked with garden vegetables.</p></div><strong>₹179</strong></div>
+        <div class="menu-item"><div><h4><span class="nonveg">●</span> Chicken Biryani</h4><p>Fragrant rice layered with spiced chicken.</p></div><strong>₹299</strong></div>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Butter Naan</h4><p>Soft tandoor-baked bread brushed with butter.</p></div><strong>₹49</strong></div>
+      </div>
+      <div class="menu-group"><h3>Desserts & drinks</h3>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Gulab Jamun</h4><p>Soft milk dumplings in a light sugar syrup.</p></div><strong>₹99</strong></div>
+        <div class="menu-item"><div><h4><span class="veg">●</span> Fresh Lime Soda</h4><p>A refreshing sweet or salted lime drink.</p></div><strong>₹79</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section offer-section">
+    <div class="section-heading"><p class="eyebrow">GOOD VALUE, GREAT TASTE</p><h2>Meal offers & daily specials</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Offer</th><th>Includes</th><th>Price</th><th>Available</th></tr></thead>
+      <tbody>
+        <tr><td>Garden Veg Combo</td><td>Dal, seasonal veg, rice, naan</td><td>₹299</td><td>Every day</td></tr>
+        <tr><td>Chicken Lunch Combo</td><td>Chicken curry, rice, salad</td><td>₹349</td><td>Mon–Fri</td></tr>
+        <tr><td>Family Feast</td><td>2 mains, breads, rice, dessert</td><td>₹899</td><td>Sat–Sun</td></tr>
+      </tbody>
+    </table></div>
+    <div class="specials"><p><strong>Tuesday:</strong> Special Dal Tadka · <strong>Friday:</strong> Chef’s Biryani · <strong>Sunday:</strong> Family Feast</p></div>
+  </section>
+
+  <section class="section enquiry-section" id="enquiry">
+    <div class="section-heading"><p class="eyebrow">PLAN YOUR VISIT</p><h2>Table enquiry</h2><p>Fill in the details below. This demo form displays a confirmation but does not make a real booking.</p></div>
+    <form id="bookingForm" class="booking-form" novalidate>
+      <div class="form-grid">
+        <label>Visitor name<input type="text" id="visitorName" name="visitorName" placeholder="Your full name" required></label>
+        <label>Contact number<input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" inputmode="numeric" required></label>
+        <label>Email address<input type="email" id="email" name="email" placeholder="name@example.com" required></label>
+        <label>Number of guests<select id="guests" name="guests" required><option value="">Select guests</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9+</option></select></label>
+        <label>Preferred date<input type="date" id="date" name="date" required></label>
+        <label>Preferred time<input type="time" id="time" name="time" required></label>
+      </div>
+      <label>Additional message (optional)<textarea name="message" rows="4" placeholder="Any special request?"></textarea></label>
+      <button class="btn" type="submit">Submit enquiry</button>
+      <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div><a class="logo footer-logo" href="index.html">Spice<span>Garden</span></a><p>Good food, made with heart.</p></div>
+  <div><strong>Contact</strong><p>+91 98765 43210<br>hello@spicegarden.example</p></div>
+  <div><strong>Opening hours</strong><p>Mon–Sun: 11:00 AM – 10:30 PM</p></div>
+  <p class="copyright">© 2026 Spice Garden. Student project demo.</p>
+</footer>
+</body>
+</html>
